@@ -18,14 +18,14 @@ pipeline {
         stage('Build') {
             steps {
                 // Compile and package the Java project
-                sh 'mvn clean install'
+                bat 'mvn clean install'
             }
         }
 
         stage('Test') {
             steps {
                 // Run unit tests
-                sh 'mvn test'
+                bat 'mvn test'
             }
             post {
                 always {
